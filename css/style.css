@@ -1,0 +1,64 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color: #E0E3FF;
+}
+.header-1 {
+    background-color: #5865F2;
+    color: #E0E3FF;
+    font-family: monospace;
+}
+.top-bar {
+    padding-left: 2%;
+    padding-top: 0.5%;
+    color: #E0E3FF;
+}
+.button-github{
+    border-color: #5865F2;
+    border-style: solid;
+    background-color: #5865F2;
+    color: white;
+    font-family: monospace;
+    cursor: pointer;
+}
+.button-github:hover{
+    opacity: 0.8;
+}
+.button-github:active {
+    opacity: 0.4;
+    cursor: progress;
+}
+.button-email {
+    border-color: #5865F2;
+    border-style: solid;
+    background-color: #5865F2;
+    color: white;
+    font-family: monospace;
+    cursor: pointer;
+}
+.button-email:hover {
+    opacity: 0.8;
+}
+.button-email:active {
+    opacity: 0.4;
+    cursor: progress;
+}
+.all-button {
+    padding-top: 15px;
+    padding-left: 2%;
+    padding-bottom: 10px;
+}
+.button-home {
+    font-family: monospace;
+    font-size: x-large;
+    border-color: #E0E3FF;
+    border-style: solid;
+    border-radius: 3px;
+    background-color: #5865F2;
+    color: #E0E3FF;
+    padding-left: 5px;
+    padding-right: 5px;
+}
